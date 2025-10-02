@@ -148,7 +148,7 @@ span {
 }
 
 .hero-section {
-    background-image: url("hero_image.jpg");
+    background-image: url("../src/hero_image.jpg");
     background-size: cover;
     height: 360px;
     display: flex;
